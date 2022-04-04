@@ -1,3 +1,10 @@
 # Studieteknik #
 ### Målpind : [Se målpind](https://github.com/mikk7867/Studieteknik/wiki/M%C3%A5lpind)
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
+* ![1]() 
+* ![2]() 
+* ![3]() 
+* ![4]() 
+* ![5]() 
+* ![6]() 
+* ![7]() 
