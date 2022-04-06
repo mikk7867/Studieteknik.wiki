@@ -9,4 +9,4 @@
 * ![6](https://github.com/mikk7867/Studieteknik/blob/main/markdown6.png) 
 * ![7](https://github.com/mikk7867/Studieteknik/blob/main/markdown7.png) 
 ### [To-do list](https://github.com/mikk7867/Studieteknik/projects/1)
-### [Planlægning af projekter]()
+### [Planlægning af projekter](https://github.com/mikk7867/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
