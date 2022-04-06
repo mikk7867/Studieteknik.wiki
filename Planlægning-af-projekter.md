@@ -1,1 +1,2 @@
-Vandfald vs Agile
+# Vandfald vs Agile 
+Vandfaldmodellen er baseret på ensrettet arbejde, én ting ad gangen. Der vil som regel ikke være noget funktionelt eller testable software før til slut i udviklingsprocessen. Agile er derimod et langt mere fleksibelt system, der i modsætning til vandfald nemt kan reagere på ændringer i projektkravene samt levere software der er funktionelt og kan testes fra tidlige faser i projektet. 
