@@ -13,3 +13,10 @@
 ### [To-do list](https://github.com/mikk7867/Studieteknik/projects/1)
 ##
 ### [Planlægning af projekter](https://github.com/mikk7867/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
+##
+### Use Case
+* ![UC]()
+##
+### Design
+* ![UI]()
+##
