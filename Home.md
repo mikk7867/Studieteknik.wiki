@@ -15,7 +15,7 @@
 ### [Planlægning af projekter](https://github.com/mikk7867/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 ##
 ### Use Case
-* ![UC]()
+* ![UC](https://github.com/mikk7867/Studieteknik/blob/main/usecase.png)
 ##
 ### Design
 * ![UI]()
