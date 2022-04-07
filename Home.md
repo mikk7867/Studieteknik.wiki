@@ -18,5 +18,6 @@
 * ![UC](https://github.com/mikk7867/Studieteknik/blob/main/usecase.png)
 ##
 ### Design
-* ![UI]()
+* ![WF](https://github.com/mikk7867/Studieteknik/blob/main/wireframe.png)
+* ![MU](https://github.com/mikk7867/Studieteknik/blob/main/mockup.png)
 ##
